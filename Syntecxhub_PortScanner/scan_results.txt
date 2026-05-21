@@ -1,0 +1,11 @@
+
+==================================================
+SYNTECXHUB CYBER SECURITY INTERNSHIP
+Professional TCP Port Scanner
+Date & Time: 2026-05-21 19:35:32.930014
+Host: scanme.nmap.org
+IP Address: 45.33.32.156
+Port Range: 1 - 100
+Open Ports: [22, 80]
+Total Open Ports: 2
+==================================================
